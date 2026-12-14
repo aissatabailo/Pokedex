@@ -1,0 +1,4 @@
+<resources>
+    <!-- Thème "système" de l'activité (le vrai thème Compose est dans ui/theme/Theme.kt) -->
+    <style name="Theme.P56" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

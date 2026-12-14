@@ -1,0 +1,276 @@
+[
+ {
+  "id": 1,
+  "name": "bulbasaur",
+  "height": 7,
+  "weight": 69,
+  "types": [
+   "grass",
+   "poison"
+  ]
+ },
+ {
+  "id": 2,
+  "name": "ivysaur",
+  "height": 10,
+  "weight": 130,
+  "types": [
+   "grass",
+   "poison"
+  ]
+ },
+ {
+  "id": 3,
+  "name": "venusaur",
+  "height": 20,
+  "weight": 1000,
+  "types": [
+   "grass",
+   "poison"
+  ]
+ },
+ {
+  "id": 4,
+  "name": "charmander",
+  "height": 6,
+  "weight": 85,
+  "types": [
+   "fire"
+  ]
+ },
+ {
+  "id": 5,
+  "name": "charmeleon",
+  "height": 11,
+  "weight": 190,
+  "types": [
+   "fire"
+  ]
+ },
+ {
+  "id": 6,
+  "name": "charizard",
+  "height": 17,
+  "weight": 905,
+  "types": [
+   "fire",
+   "flying"
+  ]
+ },
+ {
+  "id": 7,
+  "name": "squirtle",
+  "height": 5,
+  "weight": 90,
+  "types": [
+   "water"
+  ]
+ },
+ {
+  "id": 8,
+  "name": "wartortle",
+  "height": 10,
+  "weight": 225,
+  "types": [
+   "water"
+  ]
+ },
+ {
+  "id": 9,
+  "name": "blastoise",
+  "height": 16,
+  "weight": 855,
+  "types": [
+   "water"
+  ]
+ },
+ {
+  "id": 10,
+  "name": "caterpie",
+  "height": 3,
+  "weight": 29,
+  "types": [
+   "bug"
+  ]
+ },
+ {
+  "id": 11,
+  "name": "metapod",
+  "height": 7,
+  "weight": 99,
+  "types": [
+   "bug"
+  ]
+ },
+ {
+  "id": 12,
+  "name": "butterfree",
+  "height": 11,
+  "weight": 320,
+  "types": [
+   "bug",
+   "flying"
+  ]
+ },
+ {
+  "id": 13,
+  "name": "weedle",
+  "height": 3,
+  "weight": 32,
+  "types": [
+   "bug",
+   "poison"
+  ]
+ },
+ {
+  "id": 14,
+  "name": "kakuna",
+  "height": 6,
+  "weight": 100,
+  "types": [
+   "bug",
+   "poison"
+  ]
+ },
+ {
+  "id": 15,
+  "name": "beedrill",
+  "height": 10,
+  "weight": 295,
+  "types": [
+   "bug",
+   "poison"
+  ]
+ },
+ {
+  "id": 16,
+  "name": "pidgey",
+  "height": 3,
+  "weight": 18,
+  "types": [
+   "normal",
+   "flying"
+  ]
+ },
+ {
+  "id": 17,
+  "name": "pidgeotto",
+  "height": 11,
+  "weight": 300,
+  "types": [
+   "normal",
+   "flying"
+  ]
+ },
+ {
+  "id": 18,
+  "name": "pidgeot",
+  "height": 15,
+  "weight": 395,
+  "types": [
+   "normal",
+   "flying"
+  ]
+ },
+ {
+  "id": 19,
+  "name": "rattata",
+  "height": 3,
+  "weight": 35,
+  "types": [
+   "normal"
+  ]
+ },
+ {
+  "id": 20,
+  "name": "raticate",
+  "height": 7,
+  "weight": 185,
+  "types": [
+   "normal"
+  ]
+ },
+ {
+  "id": 25,
+  "name": "pikachu",
+  "height": 4,
+  "weight": 60,
+  "types": [
+   "electric"
+  ]
+ },
+ {
+  "id": 39,
+  "name": "jigglypuff",
+  "height": 5,
+  "weight": 55,
+  "types": [
+   "normal",
+   "fairy"
+  ]
+ },
+ {
+  "id": 52,
+  "name": "meowth",
+  "height": 4,
+  "weight": 42,
+  "types": [
+   "normal"
+  ]
+ },
+ {
+  "id": 54,
+  "name": "psyduck",
+  "height": 8,
+  "weight": 196,
+  "types": [
+   "water"
+  ]
+ },
+ {
+  "id": 94,
+  "name": "gengar",
+  "height": 15,
+  "weight": 405,
+  "types": [
+   "ghost",
+   "poison"
+  ]
+ },
+ {
+  "id": 133,
+  "name": "eevee",
+  "height": 3,
+  "weight": 65,
+  "types": [
+   "normal"
+  ]
+ },
+ {
+  "id": 143,
+  "name": "snorlax",
+  "height": 21,
+  "weight": 4600,
+  "types": [
+   "normal"
+  ]
+ },
+ {
+  "id": 150,
+  "name": "mewtwo",
+  "height": 20,
+  "weight": 1220,
+  "types": [
+   "psychic"
+  ]
+ },
+ {
+  "id": 151,
+  "name": "mew",
+  "height": 4,
+  "weight": 40,
+  "types": [
+   "psychic"
+  ]
+ }
+]
